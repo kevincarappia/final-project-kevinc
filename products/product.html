@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Carappia's Painting & Remodel</title>
+    <title>Product One | Carappia's Painting & Remodel</title>
     <link rel="stylesheet" href="../css/styles.css">
     <link rel="icon" href="../images/favicon.png">
     <meta name="description" content="Carappia's Painting & Remodel is a professional painting and remodeling company that provides high-quality services for residential and commercial properties.">
@@ -12,16 +12,93 @@
 <body>
     <nav>
         <div class="logo">
-            <img src="../images/logo.png" alt="Carappia's Painting & Remodel">
+            <img src="../images/mylogo.png" alt="Carappia's Painting & Remodel">
         </div>
         <ul class="nav-links">
             <li><a href="../index.html">Home</a></li>
             <li><a href="../aboutus.html">About</a></li>
-            <li><a href="../product.html">Shop</a></li>
+            <li><a href="../products/product.html">Shop</a></li>
         </ul>
     </nav>
-    <header></header>
-    <main></main>
+    <main>
+        <section class="product-details">
+            <img src="../images/product-1.png" alt="Product One">
+            <div>
+                <h1>Product One</h1>
+                <p class="price">$49.99</p>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed euismod, nunc ut</p>
+                <label for="qty">Quantity</label>
+                <input type="number" id="qty" name="qty" min="1" value="1">
+                <button type="button">Add to Cart</button>
+            </div>
+        </section>
+        <section class="tabs">
+            <div class="tab-buttons">
+                <button type="button" class="active" data-tab="description">Description</button>
+                <button type="button" class="tab-button" data-tab="details">Details</button>
+                <button type="button" class="tab-button" data-tab="shipping">shipping</button>
+            </div>
+            <div class="tab-panel" id="description">
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed euismod, nunc ut</p>
+            </div>
+            <div class="tab-panel" id="details">
+                <ul>
+                    <li>Material: High-quality paint</li>
+                    <li>Finish: Smooth and durable</li>
+                    <li>Coverage: Up to 400 sq ft per gallon</li>
+                </ul>
+            </div>
+            <div class="tab-panel" id="shipping">
+                <p>Free shipping on orders over $100.</p>
+            </div>
+        </section>
+        <section>
+            <h2>Customer Reviews</h2>
+            <div class="reviews">
+                <div class="review">
+                    <img src="../images/avatar.png" alt=" Photo of me">
+                    <p class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</p>
+                    <p>Exactly the color I was looking for!</p>
+                    <h3>John Doe</h3>
+                </div>
+                <div class="review">
+                    <img src="../images/avatar.png" alt=" Photo of me">
+                    <p class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+                    <p>Great quality and fast shipping.</p>
+                    <h3>Jane Smith</h3>
+                 </div>
+                <div class="reviews">
+                <div class="review">
+                    <img src="../images/avatar.png" alt=" Photo of me">
+                    <p class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</p>
+                    <p>Looks great in my living room! Lovely!. </p>
+                    <h3>Mike Jordan</h3>
+                </div>
+            </div>
+        </section>
+        <section>
+            <h2>FAQ</h2>
+            <div class="faqs">
+                <div class="faq">
+                <button type="button" class="faq-question">What is the return policy?</button>
+                <div class="faq-answer">
+                    <p>We offer a 30-day return policy for all products. Please contact us
+                </div>
+                <div class="faq">
+                    <button type="button" class="faq-question">How long does shipping take?</button>
+                    <div class="faq-answer">
+                        <p>Shipping times vary depending on your location. Please allow 5-7 business days for delivery.</p>
+                    </div>
+                </div>
+                <div class="faq">
+                    <button type="button" class="faq-question">Do you offer international shipping?</button>
+                    <div class="faq-answer">
+                        <p>Yes, we offer international shipping. Please contact us for more information.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
     <footer>
         <section class="footer-top">
             <div>
