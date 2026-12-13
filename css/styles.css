@@ -213,12 +213,16 @@ footer {
 }
 
 .product-details img {
-    flex: 1 1 300px;
+    flex: 0 1 500px;
+    width: 100%;
+    max-width: 500px;
+    height: auto;
     min-width: 0;
+    object-fit: contain;
 }
 
 .product-info {
-    flex: 1 1 300px
+    flex: 1 1 300px;
 }
 
 .price {
